@@ -12,3 +12,6 @@ SQL query
 
 select a ,b,lag(b,1,NULL) over (partition by a order by --) as b1 from a1
 order by a,b;
+
+-----------------------------------------------------------------------------
+http://topbullets.com/2015/03/15/rank-over-partition-by-in-r-easiest-method-to-follow/
